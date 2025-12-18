@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Trip-Finder-in-SriLanka/static/css/main.323d7611.css",
+    "main.js": "/Trip-Finder-in-SriLanka/static/js/main.8a6ad357.js",
+    "static/js/453.17f5b585.chunk.js": "/Trip-Finder-in-SriLanka/static/js/453.17f5b585.chunk.js",
+    "static/media/horton8-min.jpg": "/Trip-Finder-in-SriLanka/static/media/horton8-min.3b2208b164e50e63870d.jpg",
+    "index.html": "/Trip-Finder-in-SriLanka/index.html",
+    "main.323d7611.css.map": "/Trip-Finder-in-SriLanka/static/css/main.323d7611.css.map",
+    "main.8a6ad357.js.map": "/Trip-Finder-in-SriLanka/static/js/main.8a6ad357.js.map",
+    "453.17f5b585.chunk.js.map": "/Trip-Finder-in-SriLanka/static/js/453.17f5b585.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.323d7611.css",
+    "static/js/main.8a6ad357.js"
+  ]
+}
